@@ -1,0 +1,8 @@
+requests>=2.31
+transformers>=4.40
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+statsmodels>=0.14
+# Solo Linux o WSL2 (Semgrep no corre nativo en Windows):
+# semgrep>=1.80

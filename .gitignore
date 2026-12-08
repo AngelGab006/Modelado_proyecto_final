@@ -1,0 +1,18 @@
+# Datos y artefactos generados (ver README)
+*.jsonl
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+checkpoint-*/
+modelos_finales/
+resultados/
+outputs/
+wandb/
+# Python / Node
+__pycache__/
+.venv/
+*.log
+.ipynb_checkpoints/
